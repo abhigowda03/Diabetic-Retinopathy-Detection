@@ -1,0 +1,11 @@
+{
+  "coefficients": [
+    0.55885086,
+    1.38781586,
+    2.40031052,
+    3.38400803
+  ],
+  "metric": "quadratic_weighted_cohen_kappa",
+  "validation_kappa_after_optimization": 0.9174,
+  "source": "efficient-net-b6.ipynb Kaggle run output"
+}
